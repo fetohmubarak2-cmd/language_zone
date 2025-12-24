@@ -1,0 +1,46 @@
+name: language_zone
+description: Learn English Alphabet with sound and images
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  just_audio: ^0.9.40
+
+  flutter_localizations:
+    sdk: flutter
+
+  intl: ^0.20.2
+
+  provider: ^6.1.2  # لتبديل اللغة الفوري
+
+  perfect_freehand: ^2.0.1  # للـ Tracing
+
+  confetti: ^0.7.0  # ← جديد للكونفيتي والنجوم لما يرسم صح
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  generate: true  # ضروري لتوليد الترجمة
+
+  assets:
+    - assets/images/
+    - assets/sounds/
+    - assets/sounds/letters/
+    - assets/sounds/words/
+    - assets/images/numbers/
+    - assets/sounds/numbers/
+    - assets/images/colors/
+    - assets/sounds/colors/
+    - assets/images/shapes/
+    - assets/sounds/shapes/

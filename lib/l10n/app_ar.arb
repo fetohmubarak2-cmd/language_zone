@@ -1,0 +1,24 @@
+{
+  "@@locale": "ar",
+
+  "appTitle": "منطقة اللغة",
+  "@appTitle": {"description": "عنوان التطبيق الرئيسي"},
+
+  "welcomeMessage": "مرحبًا بك في\nمنطقة اللغة",
+  "@welcomeMessage": {"description": "رسالة الترحيب في الشاشة الرئيسية"},
+
+  "learnAlphabet": "تعلم الحروف",
+  "@learnAlphabet": {"description": "نص زر تعلم الحروف"},
+
+  "learnNumbers": "تعلم الأرقام 1-10",
+  "@learnNumbers": {"description": "نص زر تعلم الأرقام"},
+
+  "learnColors": "تعلم الألوان",
+  "@learnColors": {"description": "نص زر تعلم الألوان"},
+
+  "learnShapes": "تعلم الأشكال",
+  "@learnShapes": {"description": "نص زر تعلم الأشكال"},
+
+  "playSound": "شغّل الصوت",
+  "@playSound": {"description": "نص زر تشغيل الصوت"}
+}

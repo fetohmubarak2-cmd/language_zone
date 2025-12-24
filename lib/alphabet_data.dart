@@ -1,0 +1,200 @@
+class AlphabetItem {
+  final String letter;
+  final String word;
+  final String image;
+  final String letterSound;
+  final String wordSound;
+
+  AlphabetItem({
+    required this.letter,
+    required this.word,
+    required this.image,
+    required this.letterSound,
+    required this.wordSound,
+  });
+}
+
+final List<AlphabetItem> alphabetData = [
+  AlphabetItem(
+    letter: 'A',
+    word: 'Apple',
+    image: 'assets/images/apple.png',
+    letterSound: 'sounds/letters/a.mp3',
+    wordSound: 'sounds/words/apple.mp3',
+  ),
+  AlphabetItem(
+    letter: 'B',
+    word: 'Ball',
+    image: 'assets/images/ball.png',
+    letterSound: 'sounds/letters/b.mp3',
+    wordSound: 'sounds/words/ball.mp3',
+  ),
+  AlphabetItem(
+    letter: 'C',
+    word: 'Cat',
+    image: 'assets/images/cat.png',
+    letterSound: 'sounds/letters/c.mp3',
+    wordSound: 'sounds/words/cat.mp3',
+  ),
+  AlphabetItem(
+    letter: 'D',
+    word: 'Dog',
+    image: 'assets/images/dog.png',
+    letterSound: 'sounds/letters/d.mp3',
+    wordSound: 'sounds/words/dog.mp3',
+  ),
+  AlphabetItem(
+    letter: 'E',
+    word: 'Elephant',
+    image: 'assets/images/elephant.png',
+    letterSound: 'sounds/letters/e.mp3',
+    wordSound: 'sounds/words/elephant.mp3',
+  ),
+  AlphabetItem(
+    letter: 'F',
+    word: 'Fish',
+    image: 'assets/images/fish.png',
+    letterSound: 'sounds/letters/f.mp3',
+    wordSound: 'sounds/words/fish.mp3',
+  ),
+  AlphabetItem(
+    letter: 'G',
+    word: 'Grapes',
+    image: 'assets/images/grapes.png',
+    letterSound: 'sounds/letters/g.mp3',
+    wordSound: 'sounds/words/grapes.mp3',
+  ),
+  AlphabetItem(
+    letter: 'H',
+    word: 'house',
+    image: 'assets/images/house.png',
+    letterSound: 'sounds/letters/h.mp3',
+    wordSound: 'sounds/words/house.mp3',
+  ),
+  AlphabetItem(
+    letter: 'I',
+    word: 'Ice Cream',
+    image: 'assets/images/icecream.png',
+    letterSound: 'sounds/letters/i.mp3',
+    wordSound: 'sounds/words/ice_cream.mp3',
+  ),
+  AlphabetItem(
+    letter: 'J',
+    word: 'Juice',
+    image: 'assets/images/juice.png',
+    letterSound: 'sounds/letters/j.mp3',
+    wordSound: 'sounds/words/juice.mp3',
+  ),
+  AlphabetItem(
+    letter: 'K',
+    word: 'Kite',
+    image: 'assets/images/kite.png',
+    letterSound: 'sounds/letters/k.mp3',
+    wordSound: 'sounds/words/kite.mp3',
+  ),
+  AlphabetItem(
+    letter: 'L',
+    word: 'Lion',
+    image: 'assets/images/lion.png',
+    letterSound: 'sounds/letters/l.mp3',
+    wordSound: 'sounds/words/lion.mp3',
+  ),
+  AlphabetItem(
+    letter: 'M',
+    word: 'Monkey',
+    image: 'assets/images/monkey.png',
+    letterSound: 'sounds/letters/m.mp3',
+    wordSound: 'sounds/words/monkey.mp3',
+  ),
+  AlphabetItem(
+    letter: 'N',
+    word: 'Nest',
+    image: 'assets/images/nest.png',
+    letterSound: 'sounds/letters/n.mp3',
+    wordSound: 'sounds/words/nest.mp3',
+  ),
+  AlphabetItem(
+    letter: 'O',
+    word: 'Orange',
+    image: 'assets/images/orange.png',
+    letterSound: 'sounds/letters/o.mp3',
+    wordSound: 'sounds/words/orange.mp3',
+  ),
+  AlphabetItem(
+    letter: 'P',
+    word: 'pencil',
+    image: 'assets/images/pencil.png',
+    letterSound: 'sounds/letters/p.mp3',
+    wordSound: 'sounds/words/pencil.mp3',
+  ),
+  AlphabetItem(
+    letter: 'Q',
+    word: 'Queen',
+    image: 'assets/images/queen.png',
+    letterSound: 'sounds/letters/q.mp3',
+    wordSound: 'sounds/words/queen.mp3',
+  ),
+  AlphabetItem(
+    letter: 'R',
+    word: 'Rabbit',
+    image: 'assets/images/rabbit.png',
+    letterSound: 'sounds/letters/r.mp3',
+    wordSound: 'sounds/words/rabbit.mp3',
+  ),
+  AlphabetItem(
+    letter: 'S',
+    word: 'Sun',
+    image: 'assets/images/sun.png',
+    letterSound: 'sounds/letters/s.mp3',
+    wordSound: 'sounds/words/sun.mp3',
+  ),
+  AlphabetItem(
+    letter: 'T',
+    word: 'Tiger',
+    image: 'assets/images/tiger.png',
+    letterSound: 'sounds/letters/t.mp3',
+    wordSound: 'sounds/words/tiger.mp3',
+  ),
+  AlphabetItem(
+    letter: 'U',
+    word: 'Umbrella',
+    image: 'assets/images/umbrella.png',
+    letterSound: 'sounds/letters/u.mp3',
+    wordSound: 'sounds/words/umbrella.mp3',
+  ),
+  AlphabetItem(
+    letter: 'V',
+    word: 'Van',
+    image: 'assets/images/van.png',
+    letterSound: 'sounds/letters/v.mp3',
+    wordSound: 'sounds/words/van.mp3',
+  ),
+  AlphabetItem(
+    letter: 'W',
+    word: 'Whale',
+    image: 'assets/images/whale.png',
+    letterSound: 'sounds/letters/w.mp3',
+    wordSound: 'sounds/words/whale.mp3',
+  ),
+  AlphabetItem(
+    letter: 'X',
+    word: 'Xylophone',
+    image: 'assets/images/xylophone.png',
+    letterSound: 'sounds/letters/x.mp3',
+    wordSound: 'sounds/words/xylophone.mp3',
+  ),
+  AlphabetItem(
+    letter: 'Y',
+    word: 'Yacht',
+    image: 'assets/images/yacht.png',
+    letterSound: 'sounds/letters/y.mp3',
+    wordSound: 'sounds/words/yacht.mp3',
+  ),
+  AlphabetItem(
+    letter: 'Z',
+    word: 'Zebra',
+    image: 'assets/images/zebra.png',
+    letterSound: 'sounds/letters/z.mp3',
+    wordSound: 'sounds/words/zebra.mp3',
+  ),
+];
